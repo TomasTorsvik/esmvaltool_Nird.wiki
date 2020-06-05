@@ -1,0 +1,1 @@
+Part of esmvaltool_Nird wiki pages &copy; Tomas Torsvik, 2020
